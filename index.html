@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minicom - Minimalist Shopping Platform</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="general.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <div id="nav-bar-closed" class="active">
+        <button id="btn-open">
+            <img src="images/menu.png" alt="Menu" class="nav-icon">
+        </button>
+
+        <div class="socials">
+            <a href="https://instagram.com">
+                <img src="images/instagram.png" alt="Instagram" class="social-icon">
+            </a>
+            <a href="https://youtube.com">
+                <img src="images/youtube.png" alt="Youtube" class="social-icon">
+            </a>
+            <a href="https://x.com">
+                <img src="images/twitter.png" alt="X" class="social-icon">
+            </a>
+            <a href="https://facebook.com">
+                <img src="images/facebook.png" alt="Facebook" class="social-icon">
+            </a>
+        </div>
+    </div>
+    <div id="nav-bar-open">
+        <div>
+            <button id="btn-close">
+                <img src="images/close.png" alt="Menu" class="nav-icon">
+            </button>
+            <nav>
+                <button data-page-btn="home">HOME</button>
+                <button data-page-btn="men">MEN</button>
+                <button data-page-btn="women">WOMEN</button>
+                <button data-page-btn="contact">CONTACT</button>
+            </nav>
+        </div>
+
+        <div class="socials">
+            <a href="https://instagram.com">
+                <img src="images/instagram.png" alt="Instagram" class="social-icon">
+            </a>
+            <a href="https://youtube.com">
+                <img src="images/youtube.png" alt="Youtube" class="social-icon">
+            </a>
+            <a href="https://x.com">
+                <img src="images/twitter.png" alt="X" class="social-icon">
+            </a>
+            <a href="https://facebook.com">
+                <img src="images/facebook.png" alt="Facebook" class="social-icon">
+            </a>
+        </div>
+    </div>
+
+    <!--Home-->
+    <section id="home" data-page="home" class="page active">
+        <div class="flex justify-center">
+            <div class="flex w-80 jusify-between items-center">
+                <!--left side-->
+                <div>
+                    <h1 class="font-xxl">BOOST YOUR SPEED</h1>
+                    <p class="thin font-xl">$50.00</p>
+                    <p class="header-text font-xs">Lorem, ipsum dolor sit amet consectetur adipisicing elit.
+                        Quisquam tenetur rem ut sequi neque doloribus fugit commodi quod saepe laborum!
+                        Lorem ipsum dolor, sit amet consectetur adipisicing elit. Illo commodi,
+                        perferendis id earum incidunt mollitia culpa debitis iste nesciunt provident?
+                    </p>
+                    <button class="mt-2 btn btn-orange">Shop Now</button>
+                </div>
+                <!--right side-->
+                <div>
+                    <img src="/images/shoe1.jpg" alt="" class="header-image active" data-color="blue">
+                    <img src="/images/shoe2.jpg" alt="" class="header-image" data-color="red">
+                    <img src="/images/shoe3.jpg" alt="" class="header-image" data-color="green">
+                    <img src="/images/shoe4.jpg" alt="" class="header-image" data-color="black">
+                    <div class="flex gap-1 justify-end">
+                        <button class="color blue" data-btn-color="blue"></button>
+                        <button class="color red" data-btn-color="red"></button>
+                        <button class="color green" data-btn-color="green"></button>
+                        <button class="color black" data-btn-color="black"></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--Men-->
+    <section id="men" data-page="men" class="page">Lorem, ipsum dolor sit amet
+        consectetur adipisicing. Men</section>
+    <!--Women-->
+    <section id="women" data-page="women" class="page">Lorem, ipsum dolor sit amet
+        consectetur adipisicing. Women</section>
+    <!--Contact-->
+    <section id="contact" data-page="contact" class="page">Lorem, ipsum dolor sit amet
+        consectetur adipisicing. Contact</section>
+
+</body>
+
+</html>
